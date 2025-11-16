@@ -26,7 +26,7 @@ export function fetchTheData(status) {
 //async await digunakan juga untuk menangani fungsi promise, penggunaan async await digunakan agar lebih mudah dibaca jika dibandingkan dengan penggunaan then catch
 export async function getResponse(status) {
   try {
-    let result = await fetchData(status);
+    const result = await fetchData(status);
     console.log(result);
   } catch (error) {
     console.log(error);
