@@ -1,10 +1,10 @@
 export function createTriangle(number) {
   console.log("\n---- Create Triangle Based on The Number ----");
 
-  let check = typeof number == "number";
+  const check = typeof number == "number";
   let result = "";
 
-  if (check == false || (check == true && number < 0)) {
+  if (check === false || (check === true && number < 0)) {
     throw new Error(
       "Parameter harus bertipe data nomor dan harus nomor positif"
     );
